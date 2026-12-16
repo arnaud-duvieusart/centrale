@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+  <meta name="robots" content="noindex, nofollow">
+  <title>CENTRALE — Accès restreint</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+
+    <header class="bandeau">
+      <h1 id="titre">CENTRALE</h1>
+      <div class="sous" id="sousTitre"></div>
+      <div class="dossier">DOSSIER N° <span class="numDossier"></span></div>
+    </header>
+
+    <!-- ================= ÉCRAN DE VERROUILLAGE ================= -->
+    <div id="lock">
+      <p class="consigne">
+        AUTHENTIFICATION REQUISE<br>
+        Reliez les <b>bornes de surveillance régionales</b> dans le bon ordre.<br>
+        Toute tentative est journalisée.
+      </p>
+      <div id="patternBox"></div>
+      <p id="lockMsg"></p>
+    </div>
+
+    <!-- ================= TABLEAU DE BORD ================= -->
+    <div id="dash" class="hidden">
+
+      <nav class="modules">
+        <button data-mod="avis">⚠ AVIS DE<br>RECHERCHE</button>
+        <button data-mod="fiches">🗂 FICHES<br>CONFIDENTIELLES</button>
+        <button data-mod="logs">🎥 SÉCURITÉ<br>INTÉRIEURE</button>
+        <button data-mod="labo">🧪 LABORATOIRE<br>(SCELLÉS)</button>
+      </nav>
+
+      <!-- AVIS DE RECHERCHE -->
+      <section class="module" id="mod-avis">
+        <div class="carte">
+          <h3>AVIS DE RECHERCHE — SABOTAGE MATRIMONIAL</h3>
+          <div class="silhouette"></div>
+          <p class="statut-ligne">Portrait-robot : en cours de reconstitution (qualité insuffisante)</p>
+          <div id="compte">--:--:--</div>
+          <p class="statut-ligne">Temps restant avant CLASSEMENT SANS SUITE de l'affaire.</p>
+        </div>
+        <div class="carte">
+          <h3>ÉTAT DE L'ENQUÊTE</h3>
+          <p style="font-size:13px">
+            Un individu non identifié prépare le sabotage d'un mariage. Nos services disposent
+            d'éléments matériels mais manquent de recoupements de terrain.<br><br>
+            <span class="meta">→ Les pièces à conviction portent un numéro de SCELLÉ : faites-les analyser au LABORATOIRE.<br>
+            → Les individus fichés sont consultables dans les FICHES CONFIDENTIELLES.<br>
+            → Le journal de surveillance est interrogeable par date et heure (SÉCURITÉ INTÉRIEURE).</span>
+          </p>
+        </div>
+      </section>
+
+      <!-- FICHES -->
+      <section class="module" id="mod-fiches">
+        <div class="carte">
+          <h3>RÉPERTOIRE DES INDIVIDUS FICHÉS</h3>
+          <p class="meta">5 individus sous surveillance dans le cadre du dossier <span class="numDossier"></span>.
+          Identités protégées par l'article 9 du règlement intérieur (et par le bon sens).</p>
+        </div>
+        <div class="carte" id="blocOrdonnance">
+          <h3>🔒 EMPREINTES — ACCÈS RESTREINT</h3>
+          <p class="meta">La consultation du répertoire des empreintes digitales exige une
+          <b>ordonnance du juge d'instruction</b>. Saisissez le numéro figurant sur l'ordonnance.</p>
+          <div class="ligne">
+            <input type="text" id="ordInput" inputmode="numeric" placeholder="N° d'ordonnance">
+          </div>
+          <button class="action" id="btnOrd">PRÉSENTER L'ORDONNANCE</button>
+        </div>
+        <div class="resultat" id="ordMsg"></div>
+        <div id="listeFiches"></div>
+      </section>
+
+      <!-- LOGS -->
+      <section class="module" id="mod-logs">
+        <div class="carte">
+          <h3>JOURNAL DE SURVEILLANCE</h3>
+          <p class="meta">Interrogez les enregistrements des bornes : choisissez une date et une heure précise (à la minute).</p>
+          <div class="ligne">
+            <input type="date" id="logDate">
+            <input type="time" id="logHeure">
+          </div>
+          <button class="action" id="btnLog">INTERROGER</button>
+          <div class="resultat" id="logOut"></div>
+        </div>
+      </section>
+
+      <!-- LABO -->
+      <section class="module" id="mod-labo">
+        <div class="carte">
+          <h3>LABORATOIRE — ANALYSE DES SCELLÉS</h3>
+          <p class="meta">Saisissez le numéro de scellé inscrit sur la pièce à conviction.</p>
+          <div class="ligne">
+            <input type="text" id="laboRef" inputmode="numeric" placeholder="N° de scellé — ex : 045">
+          </div>
+          <button class="action" id="btnLabo">ANALYSER</button>
+          <div class="resultat" id="laboOut"></div>
+        </div>
+      </section>
+
+    </div>
+
+    <footer>
+      TERMINAL 7 — SESSION SURVEILLÉE · DOSSIER <span class="numDossier"></span>
+    </footer>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

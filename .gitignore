@@ -1,0 +1,11 @@
+/*
+!/.gitignore
+!/index.html
+!/app.js
+!/config.js
+!/style.css
+!/.github/
+/.github/*
+!/.github/workflows/
+/.github/workflows/*
+!/.github/workflows/pages.yml
