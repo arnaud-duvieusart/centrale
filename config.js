@@ -45,7 +45,7 @@ const CONFIG = {
       code: "ALPHA",
       empreinte: "verticilles",
       traits: [
-        "Un canard en plastique retrouvé sur la table de nuit",
+        "Fan du SCO d'Angers, il se balade avec un écocup du club",
         "Historique de visionnage : Titanic, 12 fois",
       ],
       note: "Perquisition effectuée le 12/11. L'individu a réclamé un avocat, puis des chips.",
@@ -54,7 +54,7 @@ const CONFIG = {
       code: "BRAVO",
       empreinte: "arche",
       traits: [
-        "Une médaille gravée « Champion régional de pétanque 2011 »",
+        "Toujours prêt à débouchonner une bouteille de vin, même à l'étranger",
         "Réfrigérateur sans kiwis (allergie documentée au dossier médical)",
       ],
       note: "Perquisition effectuée le 12/11. L'individu conteste la taille mentionnée au dossier.",
@@ -63,9 +63,8 @@ const CONFIG = {
       code: "CHARLIE",
       empreinte: "boucle-cicatrice",
       traits: [
-        "Un sachet de graines de pétunias",
-        "Une page d'horoscope découpée et annotée",
-        "Aucune trace de café dans le logement",
+        "Adore la cuisine indienne et toujours prêt à épicer",
+        "Se balade avec 30 m de ficelle, au cas où",
       ],
       note: "Perquisition effectuée le 13/11. Surveillance renforcée recommandée.",
     },
@@ -73,9 +72,8 @@ const CONFIG = {
       code: "DELTA",
       empreinte: "boucle",
       traits: [
-        "Un sachet de graines de pétunias",
-        "Une page d'horoscope découpée et annotée",
-        "Aucune trace de café dans le logement",
+        "Adore la cuisine indienne et toujours prêt à épicer",
+        "Se balade avec 30 m de ficelle, au cas où",
       ],
       note: "Perquisition effectuée le 13/11. Similarité troublante avec le domicile de CHARLIE.",
     },
@@ -83,7 +81,7 @@ const CONFIG = {
       code: "ECHO",
       empreinte: "spirale",
       traits: [
-        "Sept paires de chaussettes de nuit",
+        "Véritable artiste, jamais sans son pinceau",
         "Un carnet « je t'aime » traduit en 7 langues",
       ],
       note: "Perquisition effectuée le 14/11. A tenté de corrompre un agent avec un gâteau.",
@@ -92,11 +90,11 @@ const CONFIG = {
 
   // ---- Sécurité intérieure (logs) ----
   // L'ENTRÉE RÉELLE : clé = hash de "AAAA-MM-JJ|HH:MM" (format des champs date/heure).
-  // Valeur actuelle : 2026-12-05 à 03:12 — à changer via le générateur de secours.html.
+  // Valeur actuelle : 2026-12-18 à 03:12 — hash de "2026-12-18|03:12".
   logsReels: {
-    "c73ed863":
+    "84b088cf":
       "⚠ ALERTE — Individu non identifié aperçu près du local technique. " +
-      "A déposé un coffret métallique verrouillé en marmonnant des chiffres : « 2... 5... 8... 0 ». " +
+      "A déposé un coffret métallique verrouillé en marmonnant des chiffres : « 2... 2... 6... 0 ». " +
       "Une empreinte a été relevée sur place et transmise au laboratoire — voir SCELLÉ N°114.",
   },
 
@@ -139,5 +137,5 @@ const CONFIG = {
 
   // ---- Avis de recherche ----
   // Date limite avant « classement sans suite » (la fin de ta soirée)
-  deadline: "2026-12-05T23:59:00",
+  deadline: "2026-12-19T21:00:00+01:00",
 };
